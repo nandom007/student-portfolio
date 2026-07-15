@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects · Nandom Simon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <div class="logo">Nandom<span>Simon</span></div>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+                    <li><a href="projects.html" class="active"><i class="fas fa-code"></i> Projects</a></li>
+                    <li><a href="planner.html"><i class="fas fa-tasks"></i> Planner</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1><i class="fas fa-rocket"></i> My Projects</h1>
+            <p>Explore some of my work and creations</p>
+        </section>
+
+        <section class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-shopping-cart" style="font-size: 4rem; color: #2563eb;"></i>
+                    <!-- <img src="assets/images/project1.jpg" alt="E-Commerce Website"> -->
+                </div>
+                <div class="project-content">
+                    <h3>E-Commerce Platform</h3>
+                    <p class="project-summary">
+                        A fully functional e-commerce website with product listings, shopping cart, and payment integration. 
+                        Built with HTML, CSS, and JavaScript.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-primary"><i class="fas fa-eye"></i> Live Demo</a>
+                        <a href="#" class="btn-secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-tasks" style="font-size: 4rem; color: #2563eb;"></i>
+                    <!-- <img src="assets/images/project2.jpg" alt="Task Manager"> -->
+                </div>
+                <div class="project-content">
+                    <h3>Task Manager App</h3>
+                    <p class="project-summary">
+                        A responsive task management application with add, edit, delete, and complete functionality. 
+                        Features local storage for data persistence.
+                    </p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>LocalStorage</span>
+                        <span>CSS Grid</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="planner.html" class="btn-primary"><i class="fas fa-eye"></i> Live Demo</a>
+                        <a href="#" class="btn-secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-weather-sun" style="font-size: 4rem; color: #2563eb;"></i>
+                    <!-- <img src="assets/images/project3.jpg" alt="Weather App"> -->
+                </div>
+                <div class="project-content">
+                    <h3>Weather Dashboard</h3>
+                    <p class="project-summary">
+                        A weather application that fetches real-time weather data using a public API. 
+                        Includes search functionality and dynamic UI updates.
+                    </p>
+                    <div class="project-tech">
+                        <span>API Integration</span>
+                        <span>JavaScript</span>
+                        <span>Async/Await</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-primary"><i class="fas fa-eye"></i> Live Demo</a>
+                        <a href="#" class="btn-secondary"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Nandom Simon. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
